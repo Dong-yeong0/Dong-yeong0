@@ -1,1 +1,1 @@
-[![AI 사용량](https://tokscale.ai/api/embed/Dong-yeong0/svg?template=minimal&color=purple&graph=1)](https://tokscale.ai/u/Dong-yeong0)
+[![AI tokens](https://tokscale.ai/api/badge/Dong-yeong0/svg?metric=tokens&compact=1&label=AI%20tokens)](https://tokscale.ai/u/Dong-yeong0)
